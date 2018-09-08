@@ -1,4 +1,9 @@
 # <Subject, Predicate, Object> Triplets and Synonyms from Abstracts of PubMed Articles #
+### Links ###
+
+[Output Text Files](https://github.com/toadSTL/CS5560GregBrownICPSubmission/tree/master/ICP3/Tutorial%203%20Source%20Code/SparkOpenIE_WordNET_LDA/data)
+
+[Folders with updated code](https://github.com/toadSTL/CS5560GregBrownICPSubmission/tree/master/ICP3/Tutorial%203%20Source%20Code/SparkOpenIE_WordNET_LDA/src/main/scala)
 
 ### Objective ###
 
